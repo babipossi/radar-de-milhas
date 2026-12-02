@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T10:23:37Z",
+ "generatedAt": "2026-12-02T07:33:02Z",
  "config": {
   "origin": "GRU",
   "miles": {
@@ -237,9 +237,9 @@
   "fx": 5.4
  },
  "serpapi": {
-  "searchesLeft": 166,
+  "searchesLeft": 159,
   "searchesPerMonth": 250,
-  "checkedAt": "2026-12-01T10:23:37Z"
+  "checkedAt": "2026-12-02T07:34:24Z"
  },
  "miles": {
   "updatedAt": "2026-10-05T01:25:43Z",
@@ -3788,7 +3788,7 @@
   }
  },
  "roundtrip": {
-  "updatedAt": "2026-11-30T23:04:35Z",
+  "updatedAt": "2026-12-02T07:34:24Z",
   "sample": false,
   "searches": 7,
   "combos": [
@@ -3855,16 +3855,16 @@
    {
     "out": "2026-12-15",
     "back": "2027-01-07",
-    "checkedAt": "2026-11-30T23:03:36Z",
+    "checkedAt": "2026-12-02T07:33:11Z",
     "via": {
      "DOH": {
-      "price": 17269,
-      "airlines": "Qatar Airways",
-      "hoursOut": 21.4,
+      "price": 17518,
+      "airlines": "IndiGo, Qatar Airways",
+      "hoursOut": 27.6,
       "stops": 1
      },
      "FRA": {
-      "price": 20969,
+      "price": 20973,
       "airlines": "Lufthansa",
       "hoursOut": 22.6,
       "stops": 1
@@ -3950,24 +3950,24 @@
       "stops": 1
      }
     },
-    "fav": false
+    "fav": true
    },
    {
     "out": "2026-12-16",
     "back": "2027-01-07",
-    "checkedAt": "2026-11-30T23:03:28Z",
+    "checkedAt": "2026-12-02T07:33:23Z",
     "via": {
      "DOH": {
-      "price": 17269,
-      "airlines": "IndiGo, Qatar Airways",
-      "hoursOut": 21.8,
+      "price": 17518,
+      "airlines": "Qatar Airways",
+      "hoursOut": 21.4,
       "stops": 1
      },
      "FRA": {
-      "price": 21786,
-      "airlines": "Lufthansa",
-      "hoursOut": 22.6,
-      "stops": 1
+      "price": 19342,
+      "airlines": "LATAM, Lufthansa",
+      "hoursOut": 28.0,
+      "stops": 2
      }
     },
     "fav": true
@@ -4255,42 +4255,42 @@
    {
     "out": "2026-12-19",
     "back": "2027-01-07",
-    "checkedAt": "2026-11-30T23:03:50Z",
+    "checkedAt": "2026-12-02T07:33:32Z",
     "via": {
      "DOH": {
-      "price": 19774,
+      "price": 21154,
       "airlines": "Qatar Airways",
       "hoursOut": 21.4,
       "stops": 1
      },
      "FRA": {
-      "price": 17584,
-      "airlines": "Air India, Lufthansa",
-      "hoursOut": 29.6,
-      "stops": 2
+      "price": 19129,
+      "airlines": "Lufthansa",
+      "hoursOut": 22.6,
+      "stops": 1
      }
     },
-    "fav": true
+    "fav": false
    },
    {
     "out": "2026-12-19",
     "back": "2027-01-08",
-    "checkedAt": "2026-11-30T23:04:17Z",
+    "checkedAt": "2026-12-02T07:33:40Z",
     "via": {
      "DOH": {
-      "price": 21415,
+      "price": 21154,
       "airlines": "Qatar Airways",
       "hoursOut": 21.4,
       "stops": 1
      },
      "FRA": {
-      "price": 17584,
-      "airlines": "Air India, Lufthansa",
-      "hoursOut": 29.6,
-      "stops": 2
+      "price": 19129,
+      "airlines": "Lufthansa",
+      "hoursOut": 22.6,
+      "stops": 1
      }
     },
-    "fav": true
+    "fav": false
    },
    {
     "out": "2026-12-20",
@@ -4315,19 +4315,19 @@
    {
     "out": "2026-12-20",
     "back": "2027-01-05",
-    "checkedAt": "2026-11-22T17:34:09Z",
+    "checkedAt": "2026-12-02T07:34:13Z",
     "via": {
      "DOH": {
-      "price": 19935,
+      "price": 20931,
       "airlines": "Qatar Airways",
       "hoursOut": 21.4,
       "stops": 1
      },
      "FRA": {
-      "price": 22227,
+      "price": 18830,
       "airlines": "Lufthansa",
-      "hoursOut": 22.6,
-      "stops": 1
+      "hoursOut": 45.8,
+      "stops": 2
      }
     },
     "fav": false
@@ -4355,16 +4355,16 @@
    {
     "out": "2026-12-20",
     "back": "2027-01-07",
-    "checkedAt": "2026-11-22T17:34:02Z",
+    "checkedAt": "2026-12-02T07:33:54Z",
     "via": {
      "DOH": {
-      "price": 18469,
+      "price": 20931,
       "airlines": "Qatar Airways",
       "hoursOut": 21.4,
       "stops": 1
      },
      "FRA": {
-      "price": 19753,
+      "price": 17824,
       "airlines": "Lufthansa",
       "hoursOut": 45.8,
       "stops": 2
@@ -4395,22 +4395,22 @@
    {
     "out": "2026-12-21",
     "back": "2027-01-04",
-    "checkedAt": "2026-11-22T17:34:19Z",
+    "checkedAt": "2026-12-02T07:34:24Z",
     "via": {
      "DOH": {
-      "price": 19951,
-      "airlines": "Qatar Airways",
-      "hoursOut": 30.8,
+      "price": 18520,
+      "airlines": "IndiGo, Qatar Airways",
+      "hoursOut": 22.8,
       "stops": 1
      },
      "FRA": {
-      "price": 19867,
+      "price": 17259,
       "airlines": "Lufthansa",
       "hoursOut": 22.6,
       "stops": 1
      }
     },
-    "fav": false
+    "fav": true
    },
    {
     "out": "2026-12-21",
