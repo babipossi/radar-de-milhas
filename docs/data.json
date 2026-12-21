@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:54:16Z",
+ "generatedAt": "2026-12-21T19:38:25Z",
  "config": {
   "origin": "GRU",
   "miles": {
@@ -237,9 +237,9 @@
   "fx": 5.4
  },
  "serpapi": {
-  "searchesLeft": 241,
+  "searchesLeft": 238,
   "searchesPerMonth": 250,
-  "checkedAt": "2026-12-21T00:54:17Z"
+  "checkedAt": "2026-12-21T19:38:50Z"
  },
  "miles": {
   "updatedAt": "2026-10-05T01:25:43Z",
@@ -3788,9 +3788,9 @@
   }
  },
  "roundtrip": {
-  "updatedAt": "2026-12-20T15:30:59Z",
+  "updatedAt": "2026-12-21T19:38:50Z",
   "sample": false,
-  "searches": 4,
+  "searches": 3,
   "combos": [
    {
     "out": "2026-12-15",
@@ -4235,22 +4235,12 @@
    {
     "out": "2026-12-20",
     "back": "2027-01-07",
-    "checkedAt": "2026-12-20T15:30:59Z",
+    "checkedAt": "2026-12-21T19:38:50Z",
     "via": {
-     "DOH": {
-      "price": 34304,
-      "airlines": "Qatar Airways",
-      "hoursOut": 21.4,
-      "stops": 1
-     },
-     "FRA": {
-      "price": 16781,
-      "airlines": "Lufthansa",
-      "hoursOut": 44.0,
-      "stops": 2
-     }
+     "DOH": null,
+     "FRA": null
     },
-    "fav": true
+    "fav": false
    },
    {
     "out": "2026-12-20",
@@ -4265,19 +4255,19 @@
    {
     "out": "2026-12-21",
     "back": "2027-01-04",
-    "checkedAt": "2026-12-20T15:30:33Z",
+    "checkedAt": "2026-12-21T19:38:34Z",
     "via": {
      "DOH": {
-      "price": 19681,
-      "airlines": "IndiGo, Qatar Airways",
-      "hoursOut": 22.8,
+      "price": 37030,
+      "airlines": "Qatar Airways",
+      "hoursOut": 21.4,
       "stops": 1
      },
      "FRA": {
-      "price": 15191,
+      "price": 17607,
       "airlines": "Lufthansa",
-      "hoursOut": 22.6,
-      "stops": 1
+      "hoursOut": 43.1,
+      "stops": 2
      }
     },
     "fav": true
@@ -4320,24 +4310,24 @@
       "stops": 1
      }
     },
-    "fav": false
+    "fav": true
    },
    {
     "out": "2026-12-21",
     "back": "2027-01-07",
-    "checkedAt": "2026-12-20T15:30:42Z",
+    "checkedAt": "2026-12-21T19:38:42Z",
     "via": {
      "DOH": {
-      "price": 19681,
-      "airlines": "IndiGo, Qatar Airways",
-      "hoursOut": 22.8,
+      "price": 37030,
+      "airlines": "Qatar Airways",
+      "hoursOut": 21.4,
       "stops": 1
      },
      "FRA": {
-      "price": 16493,
+      "price": 17806,
       "airlines": "Lufthansa",
-      "hoursOut": 22.6,
-      "stops": 1
+      "hoursOut": 43.1,
+      "stops": 2
      }
     },
     "fav": true
