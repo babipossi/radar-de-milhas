@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T01:10:24Z",
+ "generatedAt": "2026-12-27T16:45:35Z",
  "config": {
   "origin": "GRU",
   "miles": {
@@ -239,7 +239,7 @@
  "serpapi": {
   "searchesLeft": 235,
   "searchesPerMonth": 250,
-  "checkedAt": "2026-12-27T01:10:24Z"
+  "checkedAt": "2026-12-27T16:45:36Z"
  },
  "miles": {
   "updatedAt": "2026-10-05T01:25:43Z",
@@ -3788,7 +3788,7 @@
   }
  },
  "roundtrip": {
-  "updatedAt": "2026-12-26T15:58:44Z",
+  "updatedAt": "2026-12-27T16:45:35Z",
   "sample": false,
   "searches": 0,
   "combos": [
